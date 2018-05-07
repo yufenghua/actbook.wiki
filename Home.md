@@ -1,1 +1,2 @@
-Welcome to the actbook wiki!
+利用Django的orm特性，先搭一个初步的框架，然后慢慢做完善吧。
+争取每天写一点功能
